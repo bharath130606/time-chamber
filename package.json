@@ -1,0 +1,8 @@
+{
+  "name": "time-chamber",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/engine.test.js && python tests/browser.py"
+  }
+}
