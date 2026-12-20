@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f9f7">
+  <meta name="description" content="A private, offline practice space for strategy, memory and scientific reasoning. Rewind decisions and compare paths.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>Time Chamber</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./art/mark.svg">
+  <link rel="apple-touch-icon" href="./art/icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./src/app.js"></script>
+</head>
+<body>
+  <header id="bar"></header>
+  <div id="alert" role="alert"></div>
+  <main id="main"><noscript>Enable JavaScript to enter Time Chamber.</noscript></main>
+  <dialog aria-labelledby="dialog-title"></dialog>
+  <input type="file" accept=".json,application/json" id="file" hidden>
+</body>
+</html>

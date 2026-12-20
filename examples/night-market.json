@@ -1,0 +1,58 @@
+{
+  "format": "chamber",
+  "version": 1,
+  "id": "pack-night-market",
+  "title": "The Night Market",
+  "description": "Open a food stall for one night. Feed the crowd and cover your costs before the last bus leaves.",
+  "brief": "You promised the campus kitchen at least 45 meals served and 60 credits back. Your team has nine hours of combined labour. Work through five decisions without overdrawing a resource.",
+  "transfer": "For a real event, price the smallest crowd that covers fixed costs. What commitment would you delay until you had preorders?",
+  "resources": [
+    { "name": "Credits", "initial": 60, "goal": 60 },
+    { "name": "Hours", "initial": 9, "goal": 0 },
+    { "name": "Meals served", "initial": 0, "goal": 45 }
+  ],
+  "stages": [
+    {
+      "prompt": "The evening crowd splits between the gate and the courtyard. Where do you set up?",
+      "hint": "What will you run out of first if you take the cheaper site?",
+      "choices": [
+        { "label": "Rent the fitted gate stall", "delta": [-35,-1,0], "result": "The burner is ready. You keep most of the afternoon." },
+        { "label": "Build a courtyard stand", "delta": [-10,-4,0], "result": "Cheap timber eats up four hours of labour." }
+      ]
+    },
+    {
+      "prompt": "A club offers to buy the first batch at cost. Your supplier can also deliver prepared trays.",
+      "hint": "A big first order buys certainty but ties up both people.",
+      "choices": [
+        { "label": "Cook the club order", "delta": [0,-3,25], "result": "Twenty-five students eat early. The queue is growing." },
+        { "label": "Buy trays to give away", "delta": [-20,-1,15], "result": "Fifteen meals go out before the rush." },
+        { "label": "Sell a small premium batch", "delta": [12,-2,8], "result": "High margins, slow service. Only eight people eat." }
+      ]
+    },
+    {
+      "prompt": "The gates open. How do you handle the rush?",
+      "hint": "Keep enough time for cleanup. You will have to pay for it if the crew runs late.",
+      "choices": [
+        { "label": "Serve the full menu", "delta": [32,-3,14], "result": "Customers pay well, but the line moves slowly." },
+        { "label": "Run a single soup line", "delta": [12,-2,22], "result": "The queue drains quickly." }
+      ]
+    },
+    {
+      "prompt": "Rain drives the crowd toward the bus stop. The last few customers need food.",
+      "hint": "Check both commitments before sending the team away from the stall.",
+      "choices": [
+        { "label": "Deliver meals to the bus stop", "delta": [18,-2,16], "result": "Sixteen passengers eat before boarding." },
+        { "label": "Sell the remaining snacks", "delta": [9,-1,5], "result": "Five late arrivals buy a meal." },
+        { "label": "Close the counter", "delta": [0,0,0], "result": "You save the remaining labour for cleanup." }
+      ]
+    },
+    {
+      "prompt": "The market requires a clean site before you leave.",
+      "hint": "Your final decision spends either credits or labour.",
+      "choices": [
+        { "label": "Clean up yourselves", "delta": [0,-2,0], "result": "The team washes, packs and sweeps." },
+        { "label": "Pay the site crew", "delta": [-12,0,0], "result": "The night crew takes over." }
+      ]
+    }
+  ]
+}
